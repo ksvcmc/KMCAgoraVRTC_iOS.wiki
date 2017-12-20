@@ -9,7 +9,7 @@
 
 ### 1.3 错误码
 * [[鉴权错误码|https://github.com/ksvcmc/KMCAgoraVRTC_iOS/wiki/auth_error]]  
-* [[第三方错误码|]]
+* [[第三方错误码|https://github.com/ksvcmc/KMCAgoraVRTC_iOS/wiki/agora_error_code]]
 
 ## 2. Demo说明
 * [[demo功能|]]
