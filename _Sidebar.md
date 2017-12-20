@@ -3,7 +3,7 @@
 
 ## 1. 连麦SDK说明
 
-### 1.1 [[SDK接口说明|]] 
+### 1.1 [[SDK接口说明|https://github.com/ksvcmc/KMCAgoraVRTC_iOS/wiki/sdk_interface]] 
 
 ### 1.2 [[数据回调|]] 
 
