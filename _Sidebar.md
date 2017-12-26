@@ -10,7 +10,7 @@
 * [[第三方错误码|https://github.com/ksvcmc/KMCAgoraVRTC_iOS/wiki/agora_error_code]]
 
 ## 2. Demo说明
-* [[demo功能|https://github.com/ksvcmc/KMCAgoraVRTC_iOS/wiki/demo_explain]]
-* [[连麦窗口设置|https://github.com/ksvcmc/KMCAgoraVRTC_iOS/wiki/window_rect]]
+### 2.1 [[demo功能|https://github.com/ksvcmc/KMCAgoraVRTC_iOS/wiki/demo_explain]]
+### 2.2 [[连麦窗口设置|https://github.com/ksvcmc/KMCAgoraVRTC_iOS/wiki/window_rect]]
 
 ## 3. [[接入说明|https://github.com/ksvcmc/KMCAgoraVRTC_iOS/wiki/token_apply]]
