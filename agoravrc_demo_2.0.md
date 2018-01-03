@@ -54,6 +54,10 @@ KSYMultiAgoraStreamerKit 接口说明
 
 ```
 /*
+ @abstract 加入多人连麦
+ */
+- (void)addItemId:(NSUInteger)itemId;
+/*
  @abstract 删除itemId 并更新图层
  */
 - (void)removeItemId:(NSInteger)ItemId;
