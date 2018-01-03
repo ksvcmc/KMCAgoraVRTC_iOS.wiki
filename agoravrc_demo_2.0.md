@@ -50,11 +50,11 @@ KSYMultiAgoraStreamerKit 接口说明
  */
 - (void)rtcEngine:(AgoraRtcEngineKit *)engine didOfflineOfUid:(NSUInteger)uid reason:(AgoraRtcUserOfflineReason)reason;
 ```
-调用下边的方法，把离线的uid清除并且更新视图
+调用下边的方法，把根据的uid 并且更新视图
 
 ```
 /*
- @abstract 加入多人连麦
+ @abstract 加入itemId 并更新图层
  */
 - (void)addItemId:(NSUInteger)itemId;
 /*
