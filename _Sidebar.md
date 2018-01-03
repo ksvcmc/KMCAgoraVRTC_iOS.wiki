@@ -12,5 +12,5 @@
 ## 2. Demo说明
 ### 2.1 [[连麦demo1.0功能|https://github.com/ksvcmc/KMCAgoraVRTC_iOS/wiki/demo_explain]]
 ### 2.2 [[连麦窗口设置|https://github.com/ksvcmc/KMCAgoraVRTC_iOS/wiki/window_rect]]
-### 2.3 [[连麦demo2.0功能|https://github.com/ksvcmc/KMCAgoraVRTC_iOS/wiki/window_rect]]
+### 2.3 [[连麦demo2.0功能|https://github.com/ksvcmc/KMCAgoraVRTC_iOS/wiki/agoravrc_demo_2.0]]
 ## 3. [[接入说明|https://github.com/ksvcmc/KMCAgoraVRTC_iOS/wiki/token_apply]]
